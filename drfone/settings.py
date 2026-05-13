@@ -40,7 +40,8 @@ INSTALLED_APPS = [
     "core",
     "rest_framework",
     "Managments",
-]
+    "djangojwt"
+] 
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",

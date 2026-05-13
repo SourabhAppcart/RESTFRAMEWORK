@@ -22,4 +22,5 @@ urlpatterns = [
     path("admin/", admin.site.urls),
     path("api/", include("core.urls")),
     path("api/", include("Managments.urls")),
+    path("api/", include("djangojwt.urls")),
 ]
